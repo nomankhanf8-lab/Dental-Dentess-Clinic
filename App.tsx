@@ -3,7 +3,7 @@ import { AppointmentSection } from './components/AppointmentSection';
 import { BookingModal } from './components/BookingModal';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
-import { Navbar } from './components/Navbar';
+import { Navbar } from "./Navbar";
 import { ServicesStrip } from './components/ServicesStrip';
 import { TechnologySection } from './components/TechnologySection';
 import { TreatmentsAndClinicSection } from './components/TreatmentsAndClinicSection';
