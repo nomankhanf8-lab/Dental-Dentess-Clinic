@@ -4,7 +4,7 @@ import { BookingModal } from './components/BookingModal';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from "./Navbar";
-import { ServicesStrip } from './components/ServicesStrip';
+import { ServicesStrip } from "./ServicesStrip";
 import { TechnologySection } from './components/TechnologySection';
 import { TreatmentsAndClinicSection } from './components/TreatmentsAndClinicSection';
 import { DEFAULT_PATIENT_STATS, PatientStat } from './data/studioData';
