@@ -5,7 +5,7 @@ import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
 import { Navbar } from "./Navbar";
 import { ServicesStrip } from "./ServicesStrip";
-import { TechnologySection } from './components/TechnologySection';
+import { TechnologySection } from "./TechnologySection";
 import { TreatmentsAndClinicSection } from './components/TreatmentsAndClinicSection';
 import { DEFAULT_PATIENT_STATS, PatientStat } from './data/studioData';
 
