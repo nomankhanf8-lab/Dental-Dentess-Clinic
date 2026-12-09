@@ -1,0 +1,6 @@
+{
+  "name": "DENTESS Dental Studio",
+  "description": "Luxury aesthetic and restorative dental studio combining precision digital diagnostics, bespoke porcelain artistry, and serene architectural care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
